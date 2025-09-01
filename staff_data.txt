@@ -1,0 +1,8 @@
+ Staff Information ===============
+Name - Position - Salary
+===============
+Ahmed Mohamed - Manager - Salary: 5000 EGP
+Ali Hassan - Cashier - Salary: 2000 EGP
+Fatma Mahmoud - Stock Clerk - Salary: 1800 EGP
+ahmed - cashier - Salary: 3000.0 EGP
+afaf - cashier - Salary: 4000.0 EGP
